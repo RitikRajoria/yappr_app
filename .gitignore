@@ -1,0 +1,132 @@
+# =========================
+# Miscellaneous
+# =========================
+*.class
+*.log
+*.pyc
+*.py[cod]
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.lock
+
+# =========================
+# IDEs / Editors
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# =========================
+# Node / Web
+# =========================
+node_modules/
+dist/
+web/.dart_tool/
+web/assets/
+web/packages/
+web/favicon.png
+web/index.html
+
+# =========================
+# Flutter / Dart / Pub
+# =========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+lib/firebase_options.dart
+
+
+# =========================
+# FVM
+# =========================
+.fvm/
+
+# =========================
+# Symbolication / Obfuscation
+# =========================
+app.*.symbols
+app.*.map.json
+
+# =========================
+# Android
+# =========================
+android/.gradle/
+android/.idea/
+android/.DS_Store/
+android/local.properties
+android/keystore.properties
+android/app/build/
+android/app/debug
+android/app/profile
+android/app/release
+android/app/release.jks
+android/key/release.jks
+android/gradle/
+android/app/src/main/java/io/flutter/
+
+# =========================
+# iOS / macOS
+# =========================
+ios/Flutter/*
+ios/Flutter/.last_build_id
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
+ios/Podfile.lock
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcworkspace/xcuserdata/*/**
+
+macos/Flutter/Flutter.podspec
+macos/Pods/
+macos/Runner/GeneratedPluginRegistrant.*
+macos/Runner/Flutter/ephemeral
+
+# =========================
+# Java / Maven
+# =========================
+*.jar
+target/
+
+# =========================
+# Test Reports
+# =========================
+TEST*.xml
+
+# =========================
+# Applications / Binaries
+# =========================
+*.app
+*.exe
+*.war
+
+# =========================
+# Large Media Files
+# =========================
+*.mp4
+*.tiff
+*.avi
+*.flv
+*.mov
+*.wmv
